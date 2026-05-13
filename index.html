@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GAOSHAN TECH. | China Medical Device Supply Chain Platform</title>
+  <meta name="description" content="Hong Kong Gaoshan Technology Co., Limited is a professional China medical device supply chain platform connecting Chinese healthcare innovation with global health markets." />
+  <meta name="keywords" content="GAOSHAN TECH, Hong Kong Gaoshan Technology, China medical devices, medical device supply chain, MedTech export, healthcare equipment supplier, medical equipment sourcing, China healthcare supply platform" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Hong Kong Gaoshan Technology Co., Limited" />
+  <link rel="canonical" href="https://www.gaoshantech.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.gaoshantech.com/?lang=en" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.gaoshantech.com/?lang=zh-hant" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.gaoshantech.com/?lang=zh-hans" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GAOSHAN TECH. | Connecting Chinese Healthcare, Empowering Global Health" />
+  <meta property="og:description" content="A Hong Kong-based medical device supply chain platform serving global healthcare markets." />
+  <meta property="og:url" content="https://www.gaoshantech.com/" />
+  <meta property="og:site_name" content="GAOSHAN TECH." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Hong Kong Gaoshan Technology Co., Limited",
+    "alternateName": "GAOSHAN TECH.",
+    "url": "https://www.gaoshantech.com/",
+    "description": "China Medical Device Supply Chain Platform focused on global medical device supply chain services.",
+    "telephone": "+86 18964867879",
+    "email": "jackcurme@outlook.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "UNIT NO.532B ON 5/F, STAR HOUSE, NO.3 SALISBURY ROAD",
+      "addressLocality": "Kowloon",
+      "addressRegion": "Hong Kong"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "name": "Jack Wu",
+      "contactType": "General Manager",
+      "telephone": "+86 18964867879",
+      "email": "jackcurme@outlook.com",
+      "availableLanguage": ["English", "Traditional Chinese", "Simplified Chinese"]
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #06101f;
+      --bg-2: #081a31;
+      --card: rgba(255, 255, 255, 0.08);
+      --card-strong: rgba(255, 255, 255, 0.14);
+      --line: rgba(160, 232, 255, 0.22);
+      --text: #edf8ff;
+      --muted: #9db8cc;
+      --primary: #28e6ff;
+      --secondary: #2af5a8;
+      --gold: #ffd166;
+      --danger: #ff4d8d;
+      --shadow: 0 32px 90px rgba(0, 0, 0, 0.45);
+      --radius: 28px;
+      --max: 1180px;
+      --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(40, 230, 255, 0.28), transparent 34%),
+        radial-gradient(circle at 82% 6%, rgba(42, 245, 168, 0.18), transparent 30%),
+        radial-gradient(circle at 70% 72%, rgba(255, 77, 141, 0.16), transparent 34%),
+        linear-gradient(135deg, #04101f 0%, #07182c 48%, #020812 100%);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(circle at 50% 20%, black, transparent 75%);
+      z-index: -3;
+    }
+
+    .aurora {
+      position: fixed;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.28;
+      pointer-events: none;
+      z-index: -2;
+      animation: drift 13s ease-in-out infinite alternate;
+    }
+    .aurora.one { left: -180px; top: 160px; background: var(--primary); }
+    .aurora.two { right: -160px; bottom: 60px; background: var(--secondary); animation-delay: -4s; }
+    @keyframes drift { to { transform: translate3d(80px, -60px, 0) scale(1.12); } }
+
+    a { color: inherit; text-decoration: none; }
+    img, svg { display: block; max-width: 100%; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(22px);
+      background: rgba(4, 16, 31, 0.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+    }
+    .logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 34px rgba(40, 230, 255, 0.45);
+      color: #04101f;
+      font-weight: 950;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .nav-links a:hover { color: var(--text); }
+    .lang-switch {
+      display: flex;
+      gap: 6px;
+      padding: 6px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.06);
+    }
+    .lang-switch button {
+      border: 0;
+      color: var(--muted);
+      background: transparent;
+      padding: 8px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: 0.25s;
+    }
+    .lang-switch button.active {
+      color: #04101f;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 0 22px rgba(40,230,255,0.38);
+    }
+
+    .hero {
+      min-height: calc(100vh - 78px);
+      display: grid;
+      align-items: center;
+      padding: 88px 0 70px;
+      position: relative;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.03fr 0.97fr;
+      gap: 56px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: #bdf7ff;
+      background: rgba(40, 230, 255, 0.08);
+      box-shadow: inset 0 0 24px rgba(40, 230, 255, 0.07);
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .pulse {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--secondary);
+      box-shadow: 0 0 0 8px rgba(42,245,168,0.12), 0 0 22px var(--secondary);
+    }
+    h1 {
+      margin-top: 24px;
+      font-size: clamp(3.1rem, 7vw, 6.7rem);
+      line-height: 0.92;
+      letter-spacing: -0.07em;
+      font-weight: 950;
+    }
+    .gradient-text {
+      background: linear-gradient(92deg, #fff 5%, var(--primary) 42%, var(--secondary) 80%, var(--gold));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-copy {
+      margin-top: 28px;
+      max-width: 650px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 1.8vw, 1.28rem);
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 0 22px;
+      border-radius: 999px;
+      font-weight: 850;
+      border: 1px solid var(--line);
+      transition: 0.25s ease;
+    }
+    .btn.primary {
+      color: #04101f;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 16px 45px rgba(40, 230, 255, 0.24);
+    }
+    .btn.ghost { color: var(--text); background: rgba(255,255,255,0.06); }
+    .btn:hover { transform: translateY(-3px); }
+
+    .hero-panel {
+      position: relative;
+      min-height: 560px;
+      border: 1px solid var(--line);
+      border-radius: 42px;
+      background: linear-gradient(145deg, rgba(255,255,255,0.14), rgba(255,255,255,0.045));
+      box-shadow: var(--shadow), inset 0 1px rgba(255,255,255,0.18);
+      overflow: hidden;
+      isolation: isolate;
+    }
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      inset: -2px;
+      background: conic-gradient(from 180deg, transparent, rgba(40,230,255,0.45), transparent, rgba(42,245,168,0.38), transparent);
+      animation: spin 9s linear infinite;
+      opacity: 0.55;
+    }
+    .hero-panel::after {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      border-radius: 41px;
+      background: rgba(6, 16, 31, 0.82);
+      backdrop-filter: blur(18px);
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .panel-content { position: absolute; inset: 1px; z-index: 2; padding: 34px; }
+    .orbit {
+      position: absolute;
+      inset: 88px 62px;
+      border: 1px dashed rgba(160,232,255,0.28);
+      border-radius: 50%;
+      animation: spin 22s linear infinite reverse;
+    }
+    .orbit.two { inset: 132px 112px; animation-duration: 16s; }
+    .med-core {
+      position: absolute;
+      left: 50%;
+      top: 48%;
+      transform: translate(-50%, -50%);
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 35% 25%, rgba(255,255,255,0.92), transparent 13%),
+        radial-gradient(circle, rgba(40,230,255,0.28), rgba(42,245,168,0.1) 48%, rgba(255,255,255,0.04));
+      border: 1px solid rgba(160,232,255,0.35);
+      box-shadow: 0 0 90px rgba(40,230,255,0.38), inset 0 0 50px rgba(255,255,255,0.09);
+    }
+    .cross {
+      position: relative;
+      width: 92px;
+      height: 92px;
+      filter: drop-shadow(0 0 18px rgba(42,245,168,0.8));
+    }
+    .cross::before, .cross::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: 12px;
+    }
+    .cross::before { width: 30px; height: 92px; }
+    .cross::after { width: 92px; height: 30px; }
+    .data-card {
+      position: absolute;
+      z-index: 3;
+      width: 218px;
+      padding: 16px;
+      border: 1px solid rgba(160,232,255,0.25);
+      border-radius: 22px;
+      background: rgba(255,255,255,0.09);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 18px 50px rgba(0,0,0,0.3);
+    }
+    .data-card b { display: block; font-size: 1.5rem; line-height: 1; color: #fff; }
+    .data-card span { color: var(--muted); font-size: 0.86rem; }
+    .data-card.a { left: clamp(18px, 5%, 34px); top: clamp(24px, 8%, 46px); }
+    .data-card.b { right: clamp(18px, 5%, 34px); top: 50%; transform: translateY(-50%); }
+    .data-card.c { left: clamp(22px, 8%, 52px); bottom: clamp(24px, 8%, 52px); }
+    .signal {
+      height: 7px;
+      border-radius: 999px;
+      margin-top: 12px;
+      background: linear-gradient(90deg, var(--primary), var(--secondary), transparent);
+    }
+
+    section { padding: 90px 0; }
+    .section-head {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 42px;
+    }
+    .section-kicker {
+      color: var(--secondary);
+      font-weight: 900;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+    h2 {
+      margin-top: 10px;
+      font-size: clamp(2rem, 4vw, 4.1rem);
+      line-height: 1;
+      letter-spacing: -0.05em;
+    }
+    .section-copy { color: var(--muted); font-size: 1.08rem; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,0.11), rgba(255,255,255,0.045));
+      padding: 26px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.22);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 0%, rgba(40,230,255,0.18), transparent 32%);
+      pointer-events: none;
+    }
+    .icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      color: #04101f;
+      font-weight: 950;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 0 28px rgba(42,245,168,0.26);
+      margin-bottom: 22px;
+    }
+    .card h3 { font-size: 1.28rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--line);
+      border-radius: 34px;
+      overflow: hidden;
+      background: rgba(255,255,255,0.055);
+    }
+    .stat { padding: 28px; border-right: 1px solid var(--line); }
+    .stat:last-child { border-right: 0; }
+    .stat strong {
+      display: block;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1;
+      background: linear-gradient(135deg, #fff, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat span { color: var(--muted); font-weight: 750; }
+
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+    .step {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 22px;
+      align-items: start;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background: rgba(255,255,255,0.06);
+    }
+    .step-no {
+      color: var(--primary);
+      font-size: 1.8rem;
+      font-weight: 950;
+    }
+    .step p { color: var(--muted); margin-top: 6px; }
+
+    .cta {
+      border: 1px solid rgba(160,232,255,0.35);
+      border-radius: 44px;
+      padding: 48px;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(40,230,255,0.26), transparent 36%),
+        radial-gradient(circle at 85% 85%, rgba(42,245,168,0.18), transparent 34%),
+        rgba(255,255,255,0.075);
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .contact-box {
+      display: grid;
+      gap: 14px;
+    }
+    .contact-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.16);
+      color: var(--muted);
+      word-break: break-word;
+    }
+    .contact-item b { color: var(--text); display: block; }
+
+    footer {
+      padding: 34px 0 46px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    [data-i18n] { transition: opacity 0.18s ease; }
+    .fade [data-i18n] { opacity: 0; }
+
+    @media (max-width: 920px) {
+      .nav-links { display: none; }
+      .hero-grid, .section-head, .cta { grid-template-columns: 1fr; }
+      .hero-panel { min-height: 500px; }
+      .orbit { inset: 74px 48px; }
+      .orbit.two { inset: 126px 96px; }
+      .data-card { width: min(218px, calc(50% - 34px)); }
+      .grid-3, .stats { grid-template-columns: 1fr 1fr; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat { border-bottom: 1px solid var(--line); }
+      .stat:nth-child(n+3) { border-bottom: 0; }
+    }
+    @media (max-width: 620px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .nav-inner { height: auto; padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      .hero { padding-top: 56px; }
+      h1 { font-size: clamp(2.7rem, 16vw, 4.4rem); }
+      .hero-panel { min-height: 560px; border-radius: 30px; }
+      .hero-panel::after { border-radius: 29px; }
+      .panel-content { padding: 18px; }
+      .orbit { inset: 150px 30px 120px; }
+      .orbit.two { inset: 186px 64px 154px; }
+      .med-core { top: 48%; width: 148px; height: 148px; }
+      .cross { transform: scale(0.66); }
+      .data-card { width: calc(100% - 36px); padding: 13px; }
+      .data-card.a { left: 18px; right: 18px; top: 18px; }
+      .data-card.b { left: 18px; right: 18px; top: auto; bottom: 132px; transform: none; }
+      .data-card.c { left: 18px; right: 18px; bottom: 18px; }
+      .grid-3, .stats { grid-template-columns: 1fr; }
+      .stat { border-right: 0; border-bottom: 1px solid var(--line); }
+      .stat:last-child { border-bottom: 0; }
+      .step { grid-template-columns: 1fr; }
+      .cta { padding: 26px; border-radius: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora one"></div>
+  <div class="aurora two"></div>
+
+  <nav class="nav" aria-label="Primary navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="GAOSHAN TECH home">
+        <span class="logo">G</span>
+        <span>GAOSHAN TECH.</span>
+      </a>
+      <div class="nav-links">
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#platform" data-i18n="navPlatform">Platform</a>
+        <a href="#global" data-i18n="navGlobal">Global Reach</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="lang-switch" aria-label="Language switcher">
+        <button type="button" class="active" data-lang-btn="en">EN</button>
+        <button type="button" data-lang-btn="zhHant">繁</button>
+        <button type="button" data-lang-btn="zhHans">简</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">China Medical Device Supply Chain Platform</span></div>
+          <h1><span data-i18n="heroTitleA">Connecting Chinese</span><br><span class="gradient-text" data-i18n="heroTitleB">Healthcare</span><br><span data-i18n="heroTitleC">to the World</span></h1>
+          <p class="hero-copy" data-i18n="heroCopy">GAOSHAN TECH. is a Hong Kong-based medical device supply chain platform helping trusted Chinese MedTech products reach global healthcare markets with speed, compliance and confidence.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="mailto:jackcurme@outlook.com" data-i18n="heroCta">Start Global Sourcing</a>
+            <a class="btn ghost" href="#services" data-i18n="heroSecondary">Explore Capabilities</a>
+          </div>
+        </div>
+
+        <div class="hero-panel" aria-label="Medical technology supply chain visual">
+          <div class="panel-content">
+            <div class="orbit"></div>
+            <div class="orbit two"></div>
+            <div class="med-core"><div class="cross" aria-hidden="true"></div></div>
+            <div class="data-card a">
+              <b>HK</b>
+              <span data-i18n="panelA">International platform advantage</span>
+              <div class="signal"></div>
+            </div>
+            <div class="data-card b">
+              <b>MedTech</b>
+              <span data-i18n="panelB">Professional medical device supply</span>
+              <div class="signal"></div>
+            </div>
+            <div class="data-card c">
+              <b>Global</b>
+              <span data-i18n="panelC">Cross-border healthcare access</span>
+              <div class="signal"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker" data-i18n="servicesKicker">What We Do</div>
+            <h2 data-i18n="servicesTitle">Professional medical supply chain services.</h2>
+          </div>
+          <p class="section-copy" data-i18n="servicesCopy">Built for overseas distributors, hospitals, clinics and healthcare partners seeking reliable access to Chinese medical device manufacturing and export resources.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">01</div>
+            <h3 data-i18n="service1Title">Device Sourcing</h3>
+            <p data-i18n="service1Copy">Connect with qualified Chinese medical device categories and supply resources through a focused Hong Kong gateway.</p>
+          </article>
+          <article class="card">
+            <div class="icon">02</div>
+            <h3 data-i18n="service2Title">Supply Chain Coordination</h3>
+            <p data-i18n="service2Copy">Coordinate product selection, communication, order progress and international delivery workflows for global buyers.</p>
+          </article>
+          <article class="card">
+            <div class="icon">03</div>
+            <h3 data-i18n="service3Title">Global Market Support</h3>
+            <p data-i18n="service3Copy">Support international partners with multilingual communication, export-oriented services and long-term healthcare supply cooperation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform">
+      <div class="container">
+        <div class="stats" aria-label="Company strengths">
+          <div class="stat"><strong>HK</strong><span data-i18n="stat1">International business hub</span></div>
+          <div class="stat"><strong>3</strong><span data-i18n="stat2">Languages for global access</span></div>
+          <div class="stat"><strong>24/7</strong><span data-i18n="stat3">Cross-time-zone connectivity</span></div>
+          <div class="stat"><strong>∞</strong><span data-i18n="stat4">Global healthcare possibilities</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="global">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker" data-i18n="globalKicker">Global Standard</div>
+            <h2 data-i18n="globalTitle">From China’s MedTech strength to worldwide healthcare needs.</h2>
+          </div>
+          <p class="section-copy" data-i18n="globalCopy">We position GAOSHAN TECH. as a professional bridge: grounded in Chinese medical device supply, amplified by Hong Kong’s international platform, and designed for global healthcare collaboration.</p>
+        </div>
+        <div class="timeline">
+          <div class="step">
+            <div class="step-no">01</div>
+            <div><h3 data-i18n="step1Title">Understand Healthcare Demand</h3><p data-i18n="step1Copy">Clarify product categories, destination markets and buyer requirements with international communication standards.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-no">02</div>
+            <div><h3 data-i18n="step2Title">Connect Chinese Medical Resources</h3><p data-i18n="step2Copy">Leverage China’s medical device ecosystem to identify supply resources aligned with practical market needs.</p></div>
+          </div>
+          <div class="step">
+            <div class="step-no">03</div>
+            <div><h3 data-i18n="step3Title">Enable Global Cooperation</h3><p data-i18n="step3Copy">Create efficient cross-border cooperation between healthcare buyers and Chinese MedTech supply capabilities.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <div class="section-kicker" data-i18n="contactKicker">Contact GAOSHAN TECH.</div>
+            <h2 data-i18n="contactTitle">Empower Chinese Medical Devices to Reach the World.</h2>
+            <p class="section-copy" style="margin-top:18px" data-i18n="contactCopy">Speak with Jack Wu, General Manager, to discuss medical device sourcing, supply chain cooperation and global healthcare market opportunities.</p>
+            <div class="hero-actions">
+              <a class="btn primary" href="mailto:jackcurme@outlook.com" data-i18n="emailUs">Email Us</a>
+              <a class="btn ghost" href="tel:+8618964867879" data-i18n="callUs">Call Now</a>
+            </div>
+          </div>
+          <div class="contact-box">
+            <div class="contact-item"><b data-i18n="companyLabel">Company</b>Hong Kong Gaoshan Technology Co., Limited</div>
+            <div class="contact-item"><b data-i18n="managerLabel">General Manager</b>Jack Wu</div>
+            <div class="contact-item"><b data-i18n="phoneLabel">Phone</b>+86 18964867879</div>
+            <div class="contact-item"><b data-i18n="emailLabel">Email</b>jackcurme@outlook.com</div>
+            <div class="contact-item"><b data-i18n="addressLabel">Address</b><span data-i18n="addressValue">UNIT NO.532B ON 5/F, STAR HOUSE, NO.3 SALISBURY ROAD, KOWLOON, HONG KONG</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> GAOSHAN TECH. All rights reserved.</div>
+      <div data-i18n="footerTag">Connecting Chinese Healthcare, Empowering Global Health</div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        navServices: "Services", navPlatform: "Platform", navGlobal: "Global Reach", navContact: "Contact",
+        eyebrow: "China Medical Device Supply Chain Platform",
+        heroTitleA: "Connecting Chinese", heroTitleB: "Healthcare", heroTitleC: "to the World",
+        heroCopy: "GAOSHAN TECH. is a Hong Kong-based medical device supply chain platform helping trusted Chinese MedTech products reach global healthcare markets with speed, compliance and confidence.",
+        heroCta: "Start Global Sourcing", heroSecondary: "Explore Capabilities",
+        panelA: "International platform advantage", panelB: "Professional medical device supply", panelC: "Cross-border healthcare access",
+        servicesKicker: "What We Do", servicesTitle: "Professional medical supply chain services.", servicesCopy: "Built for overseas distributors, hospitals, clinics and healthcare partners seeking reliable access to Chinese medical device manufacturing and export resources.",
+        service1Title: "Device Sourcing", service1Copy: "Connect with qualified Chinese medical device categories and supply resources through a focused Hong Kong gateway.",
+        service2Title: "Supply Chain Coordination", service2Copy: "Coordinate product selection, communication, order progress and international delivery workflows for global buyers.",
+        service3Title: "Global Market Support", service3Copy: "Support international partners with multilingual communication, export-oriented services and long-term healthcare supply cooperation.",
+        stat1: "International business hub", stat2: "Languages for global access", stat3: "Cross-time-zone connectivity", stat4: "Global healthcare possibilities",
+        globalKicker: "Global Standard", globalTitle: "From China’s MedTech strength to worldwide healthcare needs.", globalCopy: "We position GAOSHAN TECH. as a professional bridge: grounded in Chinese medical device supply, amplified by Hong Kong’s international platform, and designed for global healthcare collaboration.",
+        step1Title: "Understand Healthcare Demand", step1Copy: "Clarify product categories, destination markets and buyer requirements with international communication standards.",
+        step2Title: "Connect Chinese Medical Resources", step2Copy: "Leverage China’s medical device ecosystem to identify supply resources aligned with practical market needs.",
+        step3Title: "Enable Global Cooperation", step3Copy: "Create efficient cross-border cooperation between healthcare buyers and Chinese MedTech supply capabilities.",
+        contactKicker: "Contact GAOSHAN TECH.", contactTitle: "Empower Chinese Medical Devices to Reach the World.", contactCopy: "Speak with Jack Wu, General Manager, to discuss medical device sourcing, supply chain cooperation and global healthcare market opportunities.",
+        emailUs: "Email Us", callUs: "Call Now", companyLabel: "Company", managerLabel: "General Manager", phoneLabel: "Phone", emailLabel: "Email", addressLabel: "Address",
+        addressValue: "UNIT NO.532B ON 5/F, STAR HOUSE, NO.3 SALISBURY ROAD, KOWLOON, HONG KONG",
+        footerTag: "Connecting Chinese Healthcare, Empowering Global Health"
+      },
+      zhHant: {
+        navServices: "服務", navPlatform: "平台", navGlobal: "全球佈局", navContact: "聯絡我們",
+        eyebrow: "中國醫療器械供應鏈平台",
+        heroTitleA: "鏈通中國", heroTitleB: "醫療科技", heroTitleC: "服務全球健康",
+        heroCopy: "GAOSHAN TECH. 依托香港國際化平台優勢，聚焦全球市場，以科技化手段為海外客戶提供專業醫療器械供應鏈服務。",
+        heroCta: "開啟全球採購", heroSecondary: "了解服務能力",
+        panelA: "香港國際平台優勢", panelB: "專業醫療器械供應", panelC: "跨境醫療健康連接",
+        servicesKicker: "核心服務", servicesTitle: "專業醫療供應鏈服務。", servicesCopy: "面向海外分銷商、醫院、診所及醫療健康合作夥伴，連接中國醫療器械製造與出口資源。",
+        service1Title: "器械採購對接", service1Copy: "通過香港窗口連接優質中國醫療器械品類與供應資源。",
+        service2Title: "供應鏈協同", service2Copy: "協調產品選型、商務溝通、訂單進度與國際交付流程。",
+        service3Title: "全球市場支持", service3Copy: "以多語溝通、出口導向服務與長期協作支持國際合作夥伴。",
+        stat1: "國際商業樞紐", stat2: "三語全球溝通", stat3: "跨時區連接", stat4: "全球健康可能性",
+        globalKicker: "全球標準", globalTitle: "從中國醫療科技實力，走向全球健康需求。", globalCopy: "我們將 GAOSHAN TECH. 打造為專業橋樑：扎根中國醫療器械供應，依托香港國際平台，面向全球醫療健康合作。",
+        step1Title: "理解醫療需求", step1Copy: "以國際化溝通標準明確產品品類、目標市場與採購需求。",
+        step2Title: "連接中國醫療資源", step2Copy: "依托中國醫療器械產業生態，匹配符合市場需求的供應資源。",
+        step3Title: "促成全球合作", step3Copy: "促進海外醫療買家與中國醫療科技供應能力之間的高效跨境合作。",
+        contactKicker: "聯絡 GAOSHAN TECH.", contactTitle: "賦能中國醫療出海，讓優質設備惠及全球。", contactCopy: "聯絡總經理 Jack Wu，洽談醫療器械採購、供應鏈合作與全球健康市場機會。",
+        emailUs: "發送郵件", callUs: "立即致電", companyLabel: "公司", managerLabel: "總經理", phoneLabel: "電話", emailLabel: "郵箱", addressLabel: "地址",
+        addressValue: "香港九龍尖沙咀梳士巴利道3號星光行5樓532B室",
+        footerTag: "鏈通中國醫療，服務全球健康"
+      },
+      zhHans: {
+        navServices: "服务", navPlatform: "平台", navGlobal: "全球布局", navContact: "联系我们",
+        eyebrow: "中国医疗器械供应链平台",
+        heroTitleA: "链通中国", heroTitleB: "医疗科技", heroTitleC: "服务全球健康",
+        heroCopy: "GAOSHAN TECH. 依托香港国际化平台优势，聚焦全球市场，以科技化手段为海外客户提供专业医疗器械供应链服务。",
+        heroCta: "开启全球采购", heroSecondary: "了解服务能力",
+        panelA: "香港国际平台优势", panelB: "专业医疗器械供应", panelC: "跨境医疗健康连接",
+        servicesKicker: "核心服务", servicesTitle: "专业医疗供应链服务。", servicesCopy: "面向海外分销商、医院、诊所及医疗健康合作伙伴，连接中国医疗器械制造与出口资源。",
+        service1Title: "器械采购对接", service1Copy: "通过香港窗口连接优质中国医疗器械品类与供应资源。",
+        service2Title: "供应链协同", service2Copy: "协调产品选型、商务沟通、订单进度与国际交付流程。",
+        service3Title: "全球市场支持", service3Copy: "以多语沟通、出口导向服务与长期协作支持国际合作伙伴。",
+        stat1: "国际商业枢纽", stat2: "三语全球沟通", stat3: "跨时区连接", stat4: "全球健康可能性",
+        globalKicker: "全球标准", globalTitle: "从中国医疗科技实力，走向全球健康需求。", globalCopy: "我们将 GAOSHAN TECH. 打造为专业桥梁：扎根中国医疗器械供应，依托香港国际平台，面向全球医疗健康合作。",
+        step1Title: "理解医疗需求", step1Copy: "以国际化沟通标准明确产品品类、目标市场与采购需求。",
+        step2Title: "连接中国医疗资源", step2Copy: "依托中国医疗器械产业生态，匹配符合市场需求的供应资源。",
+        step3Title: "促成全球合作", step3Copy: "促进海外医疗买家与中国医疗科技供应能力之间的高效跨境合作。",
+        contactKicker: "联系 GAOSHAN TECH.", contactTitle: "赋能中国医疗出海，让优质设备惠及全球。", contactCopy: "联系总经理 Jack Wu，洽谈医疗器械采购、供应链合作与全球健康市场机会。",
+        emailUs: "发送邮件", callUs: "立即致电", companyLabel: "公司", managerLabel: "总经理", phoneLabel: "电话", emailLabel: "邮箱", addressLabel: "地址",
+        addressValue: "香港九龙尖沙咀梳士巴利道3号星光行5楼532B室",
+        footerTag: "链通中国医疗，服务全球健康"
+      }
+    };
+
+    const html = document.documentElement;
+    const buttons = document.querySelectorAll("[data-lang-btn]");
+    const nodes = document.querySelectorAll("[data-i18n]");
+    const metaDescription = document.querySelector('meta[name="description"]');
+    const titleMap = {
+      en: "GAOSHAN TECH. | China Medical Device Supply Chain Platform",
+      zhHant: "GAOSHAN TECH. | 中國醫療器械供應鏈平台",
+      zhHans: "GAOSHAN TECH. | 中国医疗器械供应链平台"
+    };
+    const descMap = {
+      en: "Hong Kong Gaoshan Technology Co., Limited is a professional China medical device supply chain platform connecting Chinese healthcare innovation with global health markets.",
+      zhHant: "香港高山科技有限公司是專業中國醫療器械供應鏈平台，鏈通中國醫療科技與全球健康市場。",
+      zhHans: "香港高山科技有限公司是专业中国医疗器械供应链平台，链通中国医疗科技与全球健康市场。"
+    };
+    const langAttr = { en: "en", zhHant: "zh-Hant", zhHans: "zh-Hans" };
+
+    function setLanguage(lang) {
+      const nextLang = translations[lang] ? lang : "en";
+      document.body.classList.add("fade");
+      window.setTimeout(() => {
+        nodes.forEach((node) => {
+          const key = node.getAttribute("data-i18n");
+          if (translations[nextLang][key]) node.textContent = translations[nextLang][key];
+        });
+        buttons.forEach((btn) => btn.classList.toggle("active", btn.dataset.langBtn === nextLang));
+        html.lang = langAttr[nextLang];
+        html.dataset.lang = nextLang;
+        document.title = titleMap[nextLang];
+        metaDescription.setAttribute("content", descMap[nextLang]);
+        localStorage.setItem("gaoshan-lang", nextLang);
+        document.body.classList.remove("fade");
+      }, 120);
+    }
+
+    buttons.forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.langBtn)));
+    document.getElementById("year").textContent = new Date().getFullYear();
+    setLanguage(localStorage.getItem("gaoshan-lang") || "en");
+  </script>
+</body>
+</html>
